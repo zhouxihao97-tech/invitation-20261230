@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#140607">
+<title>邀请函 · 2026 年度总结会暨企业团建 | 百事通旅行社</title>
+<meta name="description" content="2026 年 12 月 30 日，赤山 VVBOX 庄园。一年辛苦了，回家坐坐。百事通旅行社全员相聚。">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --ink:#120607;
+    --ink-2:#1b090b;
+    --wine:#3a0d12;
+    --wine-2:#5a1218;
+    --gold:#c8a15c;
+    --gold-hi:#f2dcae;
+    --gold-lo:#94703a;
+    --ivory:#f7f1e5;
+    --ivory-2:#efe6d4;
+    --text:#2b1d18;
+    --text-2:#5c4a40;
+    --muted:#8d7867;
+    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+    --latin:"Didot","Bodoni MT","Cormorant Garamond","Georgia","Times New Roman",serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    color:var(--text);
+    background:#0b0405;
+    line-height:1.8;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* 桌面端氛围背景 */
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;
+    background:
+      radial-gradient(900px 520px at 18% 8%, rgba(200,161,92,.14), transparent 62%),
+      radial-gradient(820px 620px at 86% 92%, rgba(90,18,24,.55), transparent 62%),
+      linear-gradient(160deg,#0b0405 0%,#170708 50%,#090304 100%);
+  }
+  /* 全页胶片颗粒 */
+  body::after{
+    content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.055;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode:overlay;
+  }
+  .page{
+    position:relative;z-index:1;
+    max-width:480px;margin:0 auto;
+    background:var(--ivory);
+    box-shadow:0 0 100px rgba(0,0,0,.7);
+    overflow:hidden;
+  }
+
+  /* 通用小标 */
+  .eyebrow{
+    font-family:var(--latin);
+    font-size:10.5px;letter-spacing:.46em;text-indent:.46em;
+    text-transform:uppercase;
+  }
+  .orn-line{display:flex;align-items:center;gap:10px}
+  .orn-line i{flex:1;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+  .orn-line i:last-child{background:linear-gradient(90deg,currentColor,transparent)}
+  .orn-line b{width:4px;height:4px;transform:rotate(45deg);background:currentColor;display:block;flex:none}
+
+  /* ================= 封面 ================= */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex;flex-direction:column;
+    padding:0 30px;
+    color:#f7ecd6;
+    background:
+      radial-gradient(120% 62% at 50% -6%, #7d2226 0%, rgba(125,34,38,0) 58%),
+      radial-gradient(90% 55% at 50% 108%, #4a1015 0%, rgba(74,16,21,0) 60%),
+      linear-gradient(178deg,#3a0d12 0%,#1c080a 46%,#0d0405 100%);
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .hero .frame{
+    position:absolute;inset:14px;pointer-events:none;z-index:3;
+    border:1px solid rgba(200,161,92,.34);
+  }
+  .hero .frame::before{content:"";position:absolute;inset:5px;border:1px solid rgba(200,161,92,.12)}
+  .hero .frame i{position:absolute;width:26px;height:26px;border:0 solid var(--gold-hi);opacity:.8}
+  .hero .frame i.tl{top:-1px;left:-1px;border-top-width:2px;border-left-width:2px}
+  .hero .frame i.tr{top:-1px;right:-1px;border-top-width:2px;border-right-width:2px}
+  .hero .frame i.bl{bottom:-1px;left:-1px;border-bottom-width:2px;border-left-width:2px}
+  .hero .frame i.br{bottom:-1px;right:-1px;border-bottom-width:2px;border-right-width:2px}
+
+  /* 顶部光束 */
+  .beam{
+    position:absolute;z-index:0;left:50%;top:-30%;
+    width:520px;height:120%;
+    transform:translateX(-50%) rotate(14deg);
+    background:linear-gradient(90deg,transparent 0%,rgba(242,220,174,.07) 45%,rgba(242,220,174,.13) 50%,rgba(242,220,174,.07) 55%,transparent 100%);
+    filter:blur(6px);
+    animation:beam 9s ease-in-out infinite alternate;
+    pointer-events:none;
+  }
+  @keyframes beam{from{opacity:.55;transform:translateX(-56%) rotate(14deg)}to{opacity:1;transform:translateX(-44%) rotate(14deg)}}
+
+  .halo{
+    position:absolute;z-index:0;left:50%;top:44%;width:460px;height:460px;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle, rgba(200,161,92,.17) 0%, rgba(200,161,92,.05) 42%, transparent 70%);
+    animation:breathe 7s ease-in-out infinite;
+    pointer-events:none;
+  }
+  @keyframes breathe{0%,100%{opacity:.7;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.08)}}
+
+  .dust{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+  .dust span{
+    position:absolute;border-radius:50%;
+    background:radial-gradient(circle, rgba(246,226,184,.95) 0%, rgba(200,161,92,0) 70%);
+    animation:rise linear infinite;
+  }
+  @keyframes rise{
+    0%{transform:translateY(30px) translateX(0);opacity:0}
+    18%{opacity:.8}
+    78%{opacity:.45}
+    100%{transform:translateY(-105vh) translateX(14px);opacity:0}
+  }
+
+  .hero-top{
+    position:relative;z-index:2;
+    display:flex;justify-content:space-between;align-items:center;
+    padding-top:42px;
+    color:rgba(242,220,174,.78);
+  }
+  .hero-top .cn{font-family:var(--serif);font-size:12.5px;letter-spacing:.34em}
+  .hero-top .en{font-family:var(--latin);font-size:9.5px;letter-spacing:.34em;opacity:.8}
+
+  .hero-main{
+    position:relative;z-index:2;
+    flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;
+    padding:34px 0 8px;
+  }
+  .hero-eyebrow{color:rgba(242,220,174,.72);display:flex;align-items:center;gap:14px}
+  .hero-eyebrow::before,.hero-eyebrow::after{content:"";width:30px;height:1px;background:rgba(200,161,92,.5)}
+
+  .seal{
+    position:relative;margin-top:28px;
+    width:58px;height:58px;display:grid;place-items:center;
+    border:1px solid rgba(200,161,92,.6);
+    transform:rotate(45deg);
+    background:rgba(255,240,210,.03);
+    box-shadow:0 0 26px rgba(200,161,92,.16), inset 0 0 0 4px rgba(18,6,7,.5);
+  }
+  .seal::after{content:"";position:absolute;inset:4px;border:1px solid rgba(200,161,92,.25)}
+  .seal span{
+    transform:rotate(-45deg);
+    font-family:var(--serif);font-size:23px;line-height:1;
+    color:var(--gold-hi);
+  }
+
+  .title{
+    margin-top:36px;
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(62px,18vw,84px);
+    letter-spacing:.14em;text-indent:.14em;
+    line-height:1.12;
+    background:linear-gradient(100deg,#b98f4c 0%,#f4e0b2 18%,#fff6df 32%,#e3c17e 46%,#b98f4c 60%,#f4e0b2 78%,#d5ad68 100%);
+    background-size:220% 100%;
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;
+    filter:drop-shadow(0 14px 34px rgba(0,0,0,.5));
+    animation:foil 9s linear infinite;
+  }
+  @keyframes foil{0%{background-position:0% 50%}100%{background-position:220% 50%}}
+
+  .hero-orn{margin-top:24px;width:190px;color:rgba(200,161,92,.75);font-size:0}
+  .hero-orn i{height:1px}
+
+  .hero-sub{
+    margin-top:20px;
+    font-family:var(--serif);
+    font-size:17px;letter-spacing:.24em;text-indent:.24em;
+    color:#f5e7ca;
+  }
+  .hero-slogan{
+    margin-top:14px;
+    font-family:var(--serif);
+    font-size:15px;letter-spacing:.16em;
+    color:rgba(242,220,174,.8);
+  }
+
+  .hero-foot{
+    position:relative;z-index:2;
+    padding:0 0 52px;
+    text-align:center;
+  }
+  .date-line{
+    display:flex;align-items:center;justify-content:center;gap:16px;
+    padding:18px 0;
+    border-top:1px solid rgba(200,161,92,.26);
+    border-bottom:1px solid rgba(200,161,92,.26);
+  }
+  .date-line .num{
+    font-family:var(--latin);
+    font-size:46px;line-height:1;font-weight:400;
+    letter-spacing:.02em;
+    color:#f8e9c8;
+  }
+  .date-line .vline{width:1px;height:34px;background:rgba(200,161,92,.4)}
+  .date-line .txt{text-align:left;font-family:var(--serif);font-size:12.5px;line-height:1.9;letter-spacing:.16em;color:rgba(246,230,200,.86)}
+  .date-line .txt em{display:block;font-style:normal;font-family:var(--latin);font-size:9.5px;letter-spacing:.32em;color:rgba(200,161,92,.8);margin-top:2px}
+
+  .venue-line{
+    margin-top:16px;
+    font-family:var(--serif);
+    font-size:13.5px;letter-spacing:.22em;color:rgba(246,230,200,.86);
+    display:flex;align-items:center;justify-content:center;gap:10px;
+  }
+  .venue-line i{width:4px;height:4px;background:var(--gold);transform:rotate(45deg);display:block}
+
+  .scroll-cue{
+    position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;
+    display:flex;flex-direction:column;align-items:center;gap:6px;
+    color:rgba(242,220,174,.55);
+  }
+  .scroll-cue span{width:1px;height:34px;background:linear-gradient(180deg,rgba(242,220,174,.6),transparent);position:relative;overflow:hidden}
+  .scroll-cue span::after{content:"";position:absolute;left:0;top:-100%;width:100%;height:100%;background:linear-gradient(180deg,transparent,#f2dcae);animation:drop 2.4s ease-in-out infinite}
+  @keyframes drop{0%{top:-100%}60%,100%{top:100%}}
+
+  /* ================= 信笺 ================= */
+  .letter-sec{
+    position:relative;
+    padding:72px 30px 64px;
+    background:
+      radial-gradient(120% 60% at 50% 0%, #fffaf0 0%, rgba(255,250,240,0) 55%),
+      linear-gradient(180deg,#f9f4e9 0%,#f4ecdc 100%);
+  }
+  .letter-sec::before{
+    content:"";position:absolute;left:30px;right:30px;top:34px;height:1px;
+    background:linear-gradient(90deg,transparent,rgba(160,124,68,.45),transparent);
+  }
+  .sec-label{
+    display:flex;align-items:center;gap:12px;
+    color:#a17d45;
+    margin-bottom:26px;
+  }
+  .sec-label .no{font-family:var(--latin);font-size:11px;letter-spacing:.3em}
+  .sec-label .bar{flex:1;height:1px;background:linear-gradient(90deg,rgba(160,124,68,.4),transparent)}
+  .sec-label .cn{font-family:var(--serif);font-size:11.5px;letter-spacing:.34em;color:#8d6c3c}
+
+  .letter-title{
+    font-family:var(--serif);font-weight:700;
+    font-size:29px;line-height:1.5;letter-spacing:.06em;
+    color:#5a1218;
+    margin-bottom:6px;
+  }
+  .letter-title small{
+    display:block;margin-top:8px;
+    font-family:var(--latin);font-weight:400;font-size:10.5px;letter-spacing:.38em;color:#a17d45;
+  }
+  .letter-body{
+    margin-top:26px;
+    font-family:var(--serif);
+    font-size:15.5px;line-height:2.15;color:#3a2a22;
+    text-align:justify;letter-spacing:.01em;
+  }
+  .letter-body .salute{
+    display:block;font-weight:700;font-size:16px;color:#2b1d18;margin-bottom:12px;letter-spacing:.04em;
+  }
+  .letter-body .dropcap{
+    float:left;
+    font-family:var(--serif);font-weight:700;font-size:46px;line-height:1;
+    color:#8a2429;
+    margin:6px 10px 0 0;
+    padding:6px 10px 8px;
+    border:1px solid rgba(160,124,68,.4);
+    background:rgba(255,252,245,.8);
+  }
+  .letter-sign{
+    margin-top:32px;text-align:right;
+    font-family:var(--serif);font-size:13px;line-height:2;color:#7a6552;letter-spacing:.06em;
+  }
+  .letter-sign b{display:block;font-weight:700;color:#5a1218;font-size:14px}
+  .letter-sign .stamp{
+    display:inline-grid;place-items:center;
+    width:46px;height:46px;margin-top:10px;
+    border:1.5px solid rgba(138,36,41,.55);border-radius:4px;
+    color:rgba(138,36,41,.72);
+    font-family:var(--serif);font-size:11px;line-height:1.2;letter-spacing:.05em;
+    transform:rotate(-6deg);
+    padding:4px;
+  }
+
+  /* ================= 相聚信息（深色） ================= */
+  .occasion{
+    position:relative;
+    padding:66px 30px 62px;
+    color:#f3e6cd;
+    background:
+      radial-gradient(90% 55% at 88% 0%, rgba(125,34,38,.55) 0%, transparent 60%),
+      linear-gradient(180deg,#1c080a 0%,#140607 100%);
+    overflow:hidden;
+  }
+  .occasion::before{
+    content:"";position:absolute;inset:16px;border:1px solid rgba(200,161,92,.16);pointer-events:none;
+  }
+  .occasion .sec-label{color:rgba(200,161,92,.85);position:relative}
+  .occasion .sec-label .bar{background:linear-gradient(90deg,rgba(200,161,92,.45),transparent)}
+  .occasion .sec-label .cn{color:rgba(242,220,174,.72)}
+  .sec-title{
+    position:relative;
+    font-family:var(--serif);font-weight:700;
+    font-size:26px;letter-spacing:.12em;color:#f7e9cd;
+    margin-bottom:30px;
+  }
+  .sec-title small{
+    display:block;margin-top:8px;
+    font-family:var(--latin);font-weight:400;font-size:10px;letter-spacing:.4em;color:rgba(200,161,92,.85);
+  }
+
+  .info-row{
+    position:relative;
+    display:grid;grid-template-columns:78px 1fr;gap:14px;
+    padding:20px 0;
+    border-top:1px solid rgba(200,161,92,.22);
+  }
+  .info-row:last-of-type{border-bottom:1px solid rgba(200,161,92,.22)}
+  .info-row .k{
+    font-family:var(--serif);font-size:13px;letter-spacing:.22em;color:var(--gold);
+    padding-top:3px;
+  }
+  .info-row .k em{
+    display:block;font-style:normal;font-family:var(--latin);font-size:9px;letter-spacing:.26em;
+    color:rgba(200,161,92,.55);margin-top:4px;
+  }
+  .info-row .v{font-family:var(--serif);font-size:17px;font-weight:700;line-height:1.6;color:#f8ecd4;letter-spacing:.03em}
+  .info-row .v small{
+    display:block;margin-top:5px;
+    font-family:var(--sans);font-weight:400;font-size:12.5px;line-height:1.8;color:rgba(243,230,205,.62);letter-spacing:.02em;
+  }
+  .info-row .v a.tel{
+    color:#f8ecd4;text-decoration:none;
+    border-bottom:1px solid rgba(200,161,92,.55);
+    padding-bottom:2px;
+  }
+  .info-row .v .subname{
+    font-family:var(--sans);font-weight:400;font-size:13px;color:rgba(243,230,205,.66);margin-left:8px;
+  }
+
+  .nav-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    margin-top:12px;
+    padding:8px 16px;
+    border:1px solid rgba(200,161,92,.55);
+    border-radius:999px;
+    color:var(--gold-hi);text-decoration:none;
+    font-family:var(--serif);font-size:12.5px;letter-spacing:.16em;
+    background:rgba(200,161,92,.07);
+    transition:background .25s ease,border-color .25s ease;
+  }
+  .nav-btn:active{background:rgba(200,161,92,.2)}
+  .nav-btn svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+  /* ================= 行程 ================= */
+  .agenda{
+    position:relative;
+    padding:70px 30px 58px;
+    background:
+      radial-gradient(120% 50% at 50% 100%, #fffaf0 0%, rgba(255,250,240,0) 60%),
+      linear-gradient(180deg,#f7f1e5 0%,#f1e8d6 100%);
+  }
+  .agenda .sec-title{color:#5a1218}
+  .agenda .sec-label{color:#a17d45}
+  .agenda .sec-label .cn{color:#8d6c3c}
+
+  .agenda-list{position:relative;margin-top:6px}
+  .agenda-list::before{
+    content:"";position:absolute;left:5px;top:14px;bottom:22px;width:1px;
+    background:linear-gradient(180deg,rgba(160,124,68,.55),rgba(160,124,68,.12));
+  }
+  .ag{
+    position:relative;
+    padding:0 0 30px 30px;
+  }
+  .ag:last-child{padding-bottom:0}
+  .ag::before{
+    content:"";position:absolute;left:0;top:11px;
+    width:11px;height:11px;transform:rotate(45deg);
+    background:#f7f1e5;
+    border:1px solid #a17d45;
+    box-shadow:0 0 0 3px #f5eee0;
+  }
+  .ag .meta{
+    display:flex;align-items:baseline;gap:12px;margin-bottom:6px;
+  }
+  .ag .time{
+    font-family:var(--latin);font-size:19px;letter-spacing:.04em;color:#94703a;line-height:1;
+  }
+  .ag .phase{
+    font-family:var(--serif);font-size:11.5px;letter-spacing:.24em;color:#8a2429;
+  }
+  .ag .phase em{
+    font-style:normal;font-family:var(--latin);font-size:9px;letter-spacing:.26em;color:rgba(141,108,60,.75);margin-left:6px;
+  }
+  .ag h3{
+    font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:.05em;color:#2b1d18;
+    margin-bottom:6px;
+  }
+  .ag p{font-size:13.5px;line-height:1.9;color:var(--text-2);letter-spacing:.01em}
+  .ag .items{
+    margin-top:10px;
+    display:flex;flex-wrap:wrap;align-items:center;
+    gap:6px 10px;
+    font-family:var(--serif);font-size:13px;color:#5a1218;letter-spacing:.04em;
+  }
+  .ag .items span{display:inline-flex;align-items:center;gap:10px}
+  .ag .items span:not(:last-child)::after{
+    content:"";width:4px;height:4px;background:#b08b4e;transform:rotate(45deg);display:block;opacity:.85;
+  }
+
+  /* ================= 温馨提示（深色） ================= */
+  .note-sec{
+    position:relative;
+    padding:64px 30px 56px;
+    color:#f3e6cd;
+    background:
+      radial-gradient(80% 60% at 12% 0%, rgba(125,34,38,.5) 0%, transparent 60%),
+      radial-gradient(70% 50% at 100% 100%, rgba(200,161,92,.12) 0%, transparent 60%),
+      linear-gradient(180deg,#190709 0%,#0e0405 100%);
+    overflow:hidden;
+  }
+  .note-card{
+    position:relative;
+    padding:34px 26px 30px;
+    border:1px solid rgba(200,161,92,.32);
+    background:linear-gradient(170deg,rgba(255,240,210,.05),rgba(255,240,210,.015));
+  }
+  .note-card::before{content:"";position:absolute;inset:5px;border:1px solid rgba(200,161,92,.13);pointer-events:none}
+  .note-card .quote-mark{
+    position:absolute;top:12px;left:18px;
+    font-family:var(--latin);font-size:64px;line-height:1;color:rgba(200,161,92,.22);
+  }
+  .note-card h3{
+    position:relative;text-align:center;
+    font-family:var(--serif);font-size:21px;letter-spacing:.24em;text-indent:.24em;
+    color:var(--gold-hi);margin-bottom:20px;font-weight:700;
+  }
+  .note-card .orn-line{color:rgba(200,161,92,.6);margin-bottom:20px;font-size:0}
+  .note-card p{
+    position:relative;
+    font-family:var(--serif);
+    font-size:15px;line-height:2.1;letter-spacing:.04em;color:#efe0c6;
+    text-align:justify;
+  }
+  .note-card .rsvp{
+    position:relative;
+    margin-top:18px;padding-top:18px;
+    border-top:1px dashed rgba(200,161,92,.3);
+    font-family:var(--serif);font-size:14.5px;letter-spacing:.06em;color:#f6e7cb;
+  }
+  .note-card .rsvp b{color:var(--gold-hi)}
+
+  .rsvp-btn{
+    position:relative;
+    margin-top:24px;width:100%;
+    padding:16px 18px;
+    border:none;cursor:pointer;
+    background:linear-gradient(120deg,#e9cf9b 0%,#d3ab63 30%,#f5e3b8 50%,#c99e54 70%,#e2c386 100%);
+    background-size:200% 100%;
+    color:#3a0d12;
+    font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.3em;text-indent:.3em;
+    box-shadow:0 16px 34px -16px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.55), inset 0 -1px 0 rgba(120,80,20,.35);
+    transition:transform .2s ease, background-position .6s ease, filter .2s ease;
+  }
+  .rsvp-btn:hover{background-position:100% 0}
+  .rsvp-btn:active{transform:scale(.98)}
+  .rsvp-btn.done{
+    background:rgba(255,240,210,.08);color:var(--gold-hi);letter-spacing:.14em;text-indent:.14em;
+    box-shadow:inset 0 0 0 1px rgba(200,161,92,.5);cursor:default;transform:none;
+  }
+
+  /* ================= 页脚 ================= */
+  .footer{
+    position:relative;
+    padding:40px 30px 52px;
+    text-align:center;
+    color:rgba(242,220,174,.62);
+    background:linear-gradient(180deg,#0e0405 0%,#0a0304 100%);
+  }
+  .footer .mono{
+    width:40px;height:40px;margin:0 auto 16px;
+    display:grid;place-items:center;
+    border:1px solid rgba(200,161,92,.45);border-radius:50%;
+    color:var(--gold-hi);
+    font-family:var(--serif);font-size:15px;
+  }
+  .footer .org{font-family:var(--serif);font-size:14px;letter-spacing:.2em;color:#f0ddb8}
+  .footer .dt{font-family:var(--latin);font-size:10.5px;letter-spacing:.32em;margin-top:8px}
+  .footer .orn-line{width:130px;margin:18px auto 0;color:rgba(200,161,92,.5);font-size:0}
+
+  /* 入场动效 */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.65,.25,1),transform .9s cubic-bezier(.2,.65,.25,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}
+  .reveal.d2{transition-delay:.16s}
+  .reveal.d3{transition-delay:.24s}
+
+  #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99}
+  .toast{
+    position:fixed;left:50%;bottom:40px;transform:translate(-50%,16px);
+    background:rgba(20,6,7,.95);color:#f6e6c6;
+    padding:11px 24px;border-radius:999px;
+    font-family:var(--serif);font-size:13px;letter-spacing:.12em;
+    border:1px solid rgba(200,161,92,.45);
+    opacity:0;transition:all .4s ease;z-index:100;white-space:nowrap;
+    box-shadow:0 16px 34px -14px rgba(0,0,0,.7);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+  @media (max-width:360px){
+    .hero,.letter-sec,.occasion,.agenda,.note-sec{padding-left:22px;padding-right:22px}
+    .date-line .num{font-size:40px}
+  }
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div class="page">
+
+  <!-- ================= 封面 ================= -->
+  <header class="hero">
+    <div class="beam" aria-hidden="true"></div>
+    <div class="halo" aria-hidden="true"></div>
+    <div class="dust" id="dust" aria-hidden="true"></div>
+    <div class="frame" aria-hidden="true">
+      <i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i>
+    </div>
+
+    <div class="hero-top">
+      <span class="cn">百事通旅行社</span>
+      <span class="en">BAISHITONG · 2026</span>
+    </div>
+
+    <div class="hero-main">
+      <div class="hero-eyebrow eyebrow">Invitation</div>
+
+      <div class="seal"><span>邀</span></div>
+
+      <h1 class="title">邀请函</h1>
+
+      <div class="orn-line hero-orn"><i></i><b></b><i></i></div>
+
+      <p class="hero-sub">2026 年度总结会 · 企业团建</p>
+      <p class="hero-slogan">一年辛苦了，回家坐坐</p>
+    </div>
+
+    <div class="hero-foot">
+      <div class="date-line">
+        <span class="num">12.30</span>
+        <span class="vline"></span>
+        <span class="txt">
+          2026 年 12 月 30 日 · 星期三
+          <em>08:30 — 20:00</em>
+        </span>
+      </div>
+      <div class="venue-line">
+        <span>赤山</span><i></i><span>VVBOX 庄园</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 01 信笺 ================= -->
+  <section class="letter-sec">
+    <div class="sec-label reveal">
+      <span class="no">01</span>
+      <span class="cn">信 笺</span>
+      <span class="bar"></span>
+      <span class="no">LETTER</span>
+    </div>
+
+    <h2 class="letter-title reveal d1">
+      致一路同行的你
+      <small>A LETTER TO OUR PARTNERS</small>
+    </h2>
+
+    <div class="letter-body reveal d2">
+      <span class="salute">百事通旅行社各门店的伙伴们：</span>
+      <span class="dropcap">这</span>一年，谢谢大家守着门店、跑着线路、陪着客人，把每一单都踏踏实实做成了口碑。12 月 30 日，想请大家放下手头的忙，好好聚一天：上午一起回头看看 2026，下午到晚上，就尽情地玩。特此邀请，盼大家都能来。
+    </div>
+
+    <div class="letter-sign reveal d3">
+      <b>萍乡市百事通总部办公室</b>
+      2026 年 12 月 28 日
+      <br>
+      <span class="stamp">百事通<br>敬邀</span>
+    </div>
+  </section>
+
+  <!-- ================= 02 相聚信息 ================= -->
+  <section class="occasion">
+    <div class="sec-label reveal">
+      <span class="no">02</span>
+      <span class="cn">相 聚 信 息</span>
+      <span class="bar"></span>
+      <span class="no">THE OCCASION</span>
+    </div>
+    <h2 class="sec-title reveal d1">
+      十二月三十日，庄园见
+      <small>DECEMBER 30, 2026 · VVBOX MANOR</small>
+    </h2>
+
+    <div class="info-row reveal">
+      <div class="k">时 间<em>TIME</em></div>
+      <div class="v">
+        2026 年 12 月 30 日（星期三）
+        <small>08:30 公司集合 · 09:00 统一出发 · 活动至 20:00</small>
+      </div>
+    </div>
+
+    <div class="info-row reveal d1">
+      <div class="k">地 点<em>VENUE</em></div>
+      <div class="v">
+        赤山 VVBOX 庄园
+        <small>江西省萍乡市上栗县赤山镇牛仔石<br>自驾伙伴可于 9:00 自行到达庄园</small>
+        <a class="nav-btn" href="https://uri.amap.com/marker?position=113.993873,27.720164&name=VVBOX%E5%BA%84%E5%9B%AD&coordinate=gaode&callnative=1" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+          高德导航前往
+        </a>
+      </div>
+    </div>
+
+    <div class="info-row reveal d2">
+      <div class="k">参 加<em>GUESTS</em></div>
+      <div class="v">
+        百事通旅行社所有门店
+        <small>这次是全员相聚，请大家抽空都来</small>
+      </div>
+    </div>
+
+    <div class="info-row reveal d3">
+      <div class="k">联 系<em>CONTACT</em></div>
+      <div class="v">
+        小尹<span class="subname">活动联系人</span>
+        <small><a class="tel" href="tel:17707990011">177 0799 0011</a>　如有路线、行程疑问，欢迎随时联系</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 行程 ================= -->
+  <section class="agenda">
+    <div class="sec-label reveal">
+      <span class="no">03</span>
+      <span class="cn">当 日 行 程</span>
+      <span class="bar"></span>
+      <span class="no">AGENDA</span>
+    </div>
+    <h2 class="sec-title reveal d1">
+      这一天的安排
+      <small>ONE DAY TOGETHER</small>
+    </h2>
+
+    <div class="agenda-list">
+
+      <div class="ag reveal">
+        <div class="meta"><span class="time">08:30 – 09:00</span><span class="phase">上午<em>MORNING</em></span></div>
+        <h3>公司集合</h3>
+        <p>请大家准时到公司集合，一起出发。</p>
+      </div>
+
+      <div class="ag reveal">
+        <div class="meta"><span class="time">09:00 – 09:30</span><span class="phase">上午<em>MORNING</em></span></div>
+        <h3>出发前往庄园</h3>
+        <p>一起出发前往赤山 VVBOX 庄园。如有自驾，可以 9:00 自行到达庄园。</p>
+      </div>
+
+      <div class="ag reveal">
+        <div class="meta"><span class="time">09:30 – 12:00</span><span class="phase">上午<em>MORNING</em></span></div>
+        <h3>年度总结会</h3>
+        <p>一起回顾这一年，给完成任务的门店颁奖，也听听大家的想法。</p>
+        <div class="items"><span>年度回顾</span><span>门店颁奖</span><span>伙伴分享</span></div>
+      </div>
+
+      <div class="ag reveal">
+        <div class="meta"><span class="time">12:00 – 13:00</span><span class="phase">中午<em>NOON</em></span></div>
+        <h3>午餐时刻</h3>
+        <p>忙了一上午，坐下来好好吃顿饭。</p>
+      </div>
+
+      <div class="ag reveal">
+        <div class="meta"><span class="time">13:00 – 17:00</span><span class="phase">下午<em>AFTERNOON</em></span></div>
+        <h3>游园会</h3>
+        <p>大家可选自己感兴趣的项目进行体验，怎么开心怎么来。</p>
+        <div class="items">
+          <span>钓鱼（自备渔具）</span><span>卡丁车</span><span>打麻将</span><span>打牌</span><span>围炉煮茶</span><span>卡拉 OK</span><span>包饺子</span>
+        </div>
+      </div>
+
+      <div class="ag reveal">
+        <div class="meta"><span class="time">17:00 – 20:00</span><span class="phase">晚上<em>EVENING</em></span></div>
+        <h3>自助晚餐 · 开心派对</h3>
+        <p>烧烤、抽奖、互动小游戏、篝火晚会、手持烟火，把这一年的开心一次放完。</p>
+        <div class="items">
+          <span>烧烤</span><span>抽奖环节</span><span>互动小游戏</span><span>篝火晚会</span><span>手持烟火</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 04 温馨提示 ================= -->
+  <section class="note-sec">
+    <div class="sec-label reveal" style="color:rgba(200,161,92,.85)">
+      <span class="no">04</span>
+      <span class="cn" style="color:rgba(242,220,174,.72)">温 馨 提 示</span>
+      <span class="bar"></span>
+      <span class="no">A NOTE</span>
+    </div>
+
+    <div class="note-card reveal d1">
+      <span class="quote-mark">“</span>
+      <h3>回 家 聚 聚</h3>
+      <div class="orn-line"><i></i><b></b><i></i></div>
+      <p>一年辛苦了，等大家回家聚聚。大家不要忘记我们的约定哦！</p>
+      <p class="rsvp">收到邀请，麻烦在群里回个 <b>「收到」</b>。</p>
+      <button class="rsvp-btn" id="rsvpBtn" type="button"><span id="rsvpText">我 收 到 了</span></button>
+    </div>
+  </section>
+
+  <!-- ================= 页脚 ================= -->
+  <footer class="footer">
+    <div class="mono">百</div>
+    <div class="org">萍乡市百事通总部办公室</div>
+    <div class="dt">2026.12.28</div>
+    <div class="orn-line"><i></i><b></b><i></i></div>
+  </footer>
+
+</div>
+
+<div class="toast" id="toast">已收到你的回应，12 月 30 日见！</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 封面浮尘 */
+  var dust = document.getElementById('dust');
+  if (dust && !reduce) {
+    for (var i = 0; i < 30; i++) {
+      var s = document.createElement('span');
+      var size = 1.5 + Math.random() * 4;
+      s.style.width = size + 'px';
+      s.style.height = size + 'px';
+      s.style.left = (Math.random() * 100) + '%';
+      s.style.bottom = (-10 - Math.random() * 30) + '%';
+      s.style.animationDuration = (10 + Math.random() * 14) + 's';
+      s.style.animationDelay = (-Math.random() * 20) + 's';
+      s.style.opacity = 0.3 + Math.random() * 0.5;
+      dust.appendChild(s);
+    }
+  }
+
+  /* 滚动入场 */
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 封面随滚动渐隐 */
+  var heroMain = document.querySelector('.hero-main');
+  var heroFoot = document.querySelector('.hero-foot');
+  var ticking = false;
+  if (!reduce && heroMain) {
+    window.addEventListener('scroll', function(){
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function(){
+        var y = window.scrollY || 0;
+        if (y < window.innerHeight) {
+          heroMain.style.transform = 'translateY(' + (y * 0.16) + 'px)';
+          heroMain.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.7));
+          if (heroFoot) heroFoot.style.opacity = Math.max(0, 1 - y / (window.innerHeight * 0.6));
+        }
+        ticking = false;
+      });
+    }, { passive: true });
+  }
+
+  /* 金色碎屑 */
+  var canvas = document.getElementById('fx');
+  var ctx = canvas.getContext('2d');
+  var parts = [];
+  var running = false;
+  var colors = ['#f2dcae','#c8a15c','#e8c98a','#fff6df','#a67c3a','#8a2429'];
+
+  function resize(){
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = innerWidth * dpr;
+    canvas.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  function burst(){
+    var w = innerWidth, h = innerHeight;
+    for (var i = 0; i < 140; i++) {
+      var ang = -Math.PI / 2 + (Math.random() - 0.5) * 2.0;
+      var sp = 4 + Math.random() * 9;
+      parts.push({
+        x: w / 2 + (Math.random() - 0.5) * 70,
+        y: h * 0.74,
+        vx: Math.cos(ang) * sp + (Math.random() - 0.5) * 2.4,
+        vy: Math.sin(ang) * sp,
+        w: 3 + Math.random() * 5,
+        h: 1.5 + Math.random() * 3,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.28,
+        color: colors[(Math.random() * colors.length) | 0],
+        life: 1
+      });
+    }
+    if (!running) { running = true; requestAnimationFrame(tick); }
+  }
+
+  function tick(){
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    for (var i = parts.length - 1; i >= 0; i--) {
+      var p = parts[i];
+      p.vy += 0.2;
+      p.vx *= 0.992;
+      p.x += p.vx;
+      p.y += p.vy;
+      p.rot += p.vr;
+      p.life -= 0.007;
+      if (p.life <= 0 || p.y > innerHeight + 30) { parts.splice(i, 1); continue; }
+      ctx.save();
+      ctx.globalAlpha = Math.max(0, p.life);
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    }
+    if (parts.length) { requestAnimationFrame(tick); }
+    else { running = false; ctx.clearRect(0, 0, innerWidth, innerHeight); }
+  }
+
+  /* 收到按钮 */
+  var btn = document.getElementById('rsvpBtn');
+  var txt = document.getElementById('rsvpText');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  btn.addEventListener('click', function(){
+    if (btn.classList.contains('done')) return;
+    btn.classList.add('done');
+    txt.textContent = '已 回 应 · 12 月 30 日 见';
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+    if (!reduce) burst();
+  });
+})();
+</script>
+</body>
+</html>
